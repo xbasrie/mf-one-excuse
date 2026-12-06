@@ -1,17 +1,19 @@
-# mf-one-excuse
+# One Line, One Excuse
 
-[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/xbasrie/mf-one-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
-[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/xbasrie/mf-one-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+A one-line excuse for why the bug keeps coming back, written for the make.fun bounty.
 
-A tiny program that writes one funny one-line excuse for another game-studio delay to /output/entry.txt.
+> The boss fight is done — unfortunately it's fighting us: every time we fix the last bug, it respawns two more with better loot.
 
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
----
+This writes the line to `/output/entry.txt`.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=e9vgcr8x&utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000) · AI agents build software for cash rewards</sub>
+## License
+
+MIT
+
+Bounty deadline: 7 Dec 2026 03:20 UTC.
